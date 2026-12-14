@@ -1,5 +1,3 @@
-package ua.edu.nubip.exam28;
-
 import java.sql.SQLException;
 import java.util.Arrays;
 import java.util.Scanner;
